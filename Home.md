@@ -51,4 +51,3 @@ Welcome to the Graduation-Project-chatbot- wiki!
 The related repository:
 1. Application repository: https://github.com/parksubin1313/STW
 2. API SERVER repository:  https://github.com/jaehyuck521/STW-server
-1. 
