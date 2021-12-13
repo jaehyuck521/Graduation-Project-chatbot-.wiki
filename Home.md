@@ -47,3 +47,8 @@ Welcome to the Graduation-Project-chatbot- wiki!
 * Output: 
 
 ![image](https://user-images.githubusercontent.com/74089524/145762657-3e00c33e-d00d-4921-aba0-395984e67baa.png)
+
+The related repository:
+1. Application repository: https://github.com/parksubin1313/STW
+2. API SERVER repository:  https://github.com/jaehyuck521/STW-server
+1. 
